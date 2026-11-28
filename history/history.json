@@ -7171,6 +7171,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-11-28",
+      "quote": {
+        "text": "You can love someone deeply and remain incompatible with the life that being close to them keeps asking you to accept.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#softstrength",
+        "#selfgrowthjourney",
+        "#positivity",
+        "#glimpseofthoughts",
+        "#intentionalliving",
+        "#growth",
+        "#quietwisdom",
+        "#mindsetshift",
+        "#quotes",
+        "#editorialquotes",
+        "#disciplineequalsfreedom",
+        "#inspiration",
+        "#thoughtfulwords",
+        "#meaningfullife",
+        "#motivation",
+        "#mindfulwriting",
+        "#reflectivewriting",
+        "#mindfulness",
+        "#dailyreflection",
+        "#modernwisdom"
+      ],
+      "image": "output/2026-11-28-morning-46154609867-1.png",
+      "video": "output/2026-11-28-morning-46154609867-1-reel.mp4",
+      "audio": "Audio/ReelAudio-20992.mp3",
+      "audio_index": 1,
+      "generated_at": "2026-11-28T14:26:00+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "17975345022204649",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

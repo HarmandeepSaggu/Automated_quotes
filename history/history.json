@@ -7265,6 +7265,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-11-29",
+      "quote": {
+        "text": "It hurts to realize that you were loyal to a possibility. The person kept showing you who they were; you kept meeting the version you hoped would arrive.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#dailyreflection",
+        "#intentionalliving",
+        "#growth",
+        "#innerstillness",
+        "#mindsetshift",
+        "#quotes",
+        "#softstrength",
+        "#disciplineequalsfreedom",
+        "#inspiration",
+        "#glimpseofthoughts",
+        "#meaningfullife",
+        "#motivation",
+        "#quietwisdom",
+        "#reflectivewriting",
+        "#mindfulness",
+        "#editorialquotes",
+        "#modernwisdom",
+        "#success",
+        "#thoughtfulwords",
+        "#quotesdaily"
+      ],
+      "image": "output/2026-11-29-night-46196528928-1.png",
+      "video": "output/2026-11-29-night-46196528928-1-reel.mp4",
+      "audio": "Audio/ReelAudio-5731.mp3",
+      "audio_index": 3,
+      "generated_at": "2026-11-28T22:25:03+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18138610306663253",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

@@ -7218,6 +7218,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-11-29",
+      "quote": {
+        "text": "A person who only values your softness may call your limits a personality change. They were comfortable with the version of you that never required anything in return.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#mindfulwriting",
+        "#disciplineequalsfreedom",
+        "#wisdom",
+        "#dailyreflection",
+        "#meaningfullife",
+        "#positivity",
+        "#innerstillness",
+        "#reflectivewriting",
+        "#growth",
+        "#softstrength",
+        "#modernwisdom",
+        "#quotes",
+        "#glimpseofthoughts",
+        "#quotesdaily",
+        "#inspiration",
+        "#quietwisdom",
+        "#lifeinwords",
+        "#motivation",
+        "#editorialquotes",
+        "#deepquotes"
+      ],
+      "image": "output/2026-11-29-evening-46176650154-1.png",
+      "video": "output/2026-11-29-evening-46176650154-1-reel.mp4",
+      "audio": "Audio/ReelAudio-36387.mp3",
+      "audio_index": 2,
+      "generated_at": "2026-11-28T18:35:17+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18122741207279132",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

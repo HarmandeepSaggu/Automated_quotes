@@ -7312,6 +7312,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-11-29",
+      "quote": {
+        "text": "Some apologies repair the relationship. Others only restore the speaker's access to the person they hurt. The difference appears in what changes afterward.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#thoughtfulwords",
+        "#lifeinwords",
+        "#success",
+        "#mindfulwriting",
+        "#deepquotes",
+        "#love",
+        "#dailyreflection",
+        "#selfgrowthjourney",
+        "#life",
+        "#innerstillness",
+        "#intentionalliving",
+        "#wisdom",
+        "#softstrength",
+        "#mindsetshift",
+        "#positivity",
+        "#glimpseofthoughts",
+        "#disciplineequalsfreedom",
+        "#growth",
+        "#quietwisdom",
+        "#meaningfullife"
+      ],
+      "image": "output/2026-11-29-morning-46272970931-1.png",
+      "video": "output/2026-11-29-morning-46272970931-1-reel.mp4",
+      "audio": "Audio/ReelAudio-86980.mp3",
+      "audio_index": 4,
+      "generated_at": "2026-11-29T14:28:12+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "17974401033196578",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

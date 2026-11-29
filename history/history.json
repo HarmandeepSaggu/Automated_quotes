@@ -7359,6 +7359,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-11-30",
+      "quote": {
+        "text": "You can be easy to talk to and still difficult to know. Listening to everyone else can become another way to keep your own life private.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#glimpseofthoughts",
+        "#meaningfullife",
+        "#motivation",
+        "#quietwisdom",
+        "#reflectivewriting",
+        "#mindfulness",
+        "#editorialquotes",
+        "#modernwisdom",
+        "#success",
+        "#thoughtfulwords",
+        "#quotesdaily",
+        "#love",
+        "#mindfulwriting",
+        "#lifeinwords",
+        "#life",
+        "#dailyreflection",
+        "#deepquotes",
+        "#wisdom",
+        "#innerstillness",
+        "#selfgrowthjourney"
+      ],
+      "image": "output/2026-11-30-evening-46298043846-1.png",
+      "video": "output/2026-11-30-evening-46298043846-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-11-29T18:56:51+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18366678571222008",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

@@ -7453,6 +7453,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-11-30",
+      "quote": {
+        "text": "A quiet relationship is not necessarily a safe one. Some silences mean comfort; others mean both people have learned which truths will start a fight.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#softstrength",
+        "#intentionalliving",
+        "#wisdom",
+        "#glimpseofthoughts",
+        "#mindsetshift",
+        "#positivity",
+        "#quietwisdom",
+        "#disciplineequalsfreedom",
+        "#growth",
+        "#editorialquotes",
+        "#meaningfullife",
+        "#quotes",
+        "#thoughtfulwords",
+        "#reflectivewriting",
+        "#inspiration",
+        "#mindfulwriting",
+        "#modernwisdom",
+        "#motivation",
+        "#dailyreflection",
+        "#quotesdaily"
+      ],
+      "image": "output/2026-11-30-morning-46471608899-1.png",
+      "video": "output/2026-11-30-morning-46471608899-1-reel.mp4",
+      "audio": "Audio/ReelAudio-36387.mp3",
+      "audio_index": 2,
+      "generated_at": "2026-11-30T17:17:32+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18142353787659670",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

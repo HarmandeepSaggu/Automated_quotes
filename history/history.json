@@ -7500,6 +7500,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-01",
+      "quote": {
+        "text": "You can forgive someone without giving them the same place in your life. Understanding why they hurt you does not remove the information.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#thoughtfulwords",
+        "#intentionalliving",
+        "#motivation",
+        "#mindfulwriting",
+        "#mindsetshift",
+        "#mindfulness",
+        "#dailyreflection",
+        "#disciplineequalsfreedom",
+        "#success",
+        "#innerstillness",
+        "#meaningfullife",
+        "#love",
+        "#softstrength",
+        "#reflectivewriting",
+        "#life",
+        "#glimpseofthoughts",
+        "#modernwisdom",
+        "#wisdom",
+        "#quietwisdom",
+        "#quotesdaily"
+      ],
+      "image": "output/2026-12-01-evening-46539795917-1.png",
+      "video": "output/2026-12-01-evening-46539795917-1-reel.mp4",
+      "audio": "Audio/ReelAudio-5731.mp3",
+      "audio_index": 3,
+      "generated_at": "2026-11-30T23:48:17+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "17919092043504738",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

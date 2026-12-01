@@ -7547,6 +7547,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-01",
+      "quote": {
+        "text": "The hardest boundary to keep is the one that protects you from returning to a conversation where you already know your feelings will be debated.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#mindfulwriting",
+        "#lifeinwords",
+        "#growth",
+        "#dailyreflection",
+        "#deepquotes",
+        "#quotes",
+        "#innerstillness",
+        "#selfgrowthjourney",
+        "#inspiration",
+        "#softstrength",
+        "#intentionalliving",
+        "#motivation",
+        "#glimpseofthoughts",
+        "#mindsetshift",
+        "#mindfulness",
+        "#quietwisdom",
+        "#disciplineequalsfreedom",
+        "#success",
+        "#editorialquotes",
+        "#meaningfullife"
+      ],
+      "image": "output/2026-12-01-night-46591395517-1.png",
+      "video": "output/2026-12-01-night-46591395517-1-reel.mp4",
+      "audio": "Audio/ReelAudio-86980.mp3",
+      "audio_index": 4,
+      "generated_at": "2026-12-01T06:33:52+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18148283395590548",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

@@ -7641,6 +7641,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-02",
+      "quote": {
+        "text": "Being chosen after you ask to be chosen can feel different from being wanted. You start wondering whether affection arrived or whether responsibility finally did.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#glimpseofthoughts",
+        "#lifeinwords",
+        "#inspiration",
+        "#quietwisdom",
+        "#deepquotes",
+        "#motivation",
+        "#editorialquotes",
+        "#selfgrowthjourney",
+        "#mindfulness",
+        "#thoughtfulwords",
+        "#intentionalliving",
+        "#success",
+        "#mindfulwriting",
+        "#mindsetshift",
+        "#love",
+        "#dailyreflection",
+        "#disciplineequalsfreedom",
+        "#life",
+        "#innerstillness",
+        "#meaningfullife"
+      ],
+      "image": "output/2026-12-02-evening-46840541319-1.png",
+      "video": "output/2026-12-02-evening-46840541319-1-reel.mp4",
+      "audio": "Audio/ReelAudio-20992.mp3",
+      "audio_index": 1,
+      "generated_at": "2026-12-02T08:21:47+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18116062751138033",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

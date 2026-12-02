@@ -7688,6 +7688,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-02",
+      "quote": {
+        "text": "You can outgrow a friendship without anyone becoming a bad person. Sometimes the distance is simply the honest shape of two lives moving differently.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#mindfulwriting",
+        "#selfgrowthjourney",
+        "#success",
+        "#dailyreflection",
+        "#intentionalliving",
+        "#love",
+        "#innerstillness",
+        "#mindsetshift",
+        "#life",
+        "#softstrength",
+        "#disciplineequalsfreedom",
+        "#wisdom",
+        "#glimpseofthoughts",
+        "#meaningfullife",
+        "#positivity",
+        "#quietwisdom",
+        "#reflectivewriting",
+        "#growth",
+        "#editorialquotes",
+        "#modernwisdom"
+      ],
+      "image": "output/2026-12-02-night-46893952781-1.png",
+      "video": "output/2026-12-02-night-46893952781-1-reel.mp4",
+      "audio": "Audio/ReelAudio-36387.mp3",
+      "audio_index": 2,
+      "generated_at": "2026-12-02T13:40:24+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18088696298325265",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

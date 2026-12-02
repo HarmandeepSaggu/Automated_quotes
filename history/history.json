@@ -7594,6 +7594,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-02",
+      "quote": {
+        "text": "There is a loneliness that appears after you stop performing. Some people were attached to the version of you that made their lives easier.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#dailyreflection",
+        "#selfgrowthjourney",
+        "#growth",
+        "#innerstillness",
+        "#intentionalliving",
+        "#quotes",
+        "#softstrength",
+        "#mindsetshift",
+        "#inspiration",
+        "#glimpseofthoughts",
+        "#disciplineequalsfreedom",
+        "#motivation",
+        "#quietwisdom",
+        "#meaningfullife",
+        "#mindfulness",
+        "#editorialquotes",
+        "#reflectivewriting",
+        "#success",
+        "#thoughtfulwords",
+        "#modernwisdom"
+      ],
+      "image": "output/2026-12-02-morning-46776372091-1.png",
+      "video": "output/2026-12-02-morning-46776372091-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-02T00:09:36+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18650000110013240",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

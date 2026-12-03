@@ -7829,6 +7829,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-03",
+      "quote": {
+        "text": "Some people call you distant when you stop offering them the private explanation that used to make your silence convenient.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#mindfulwriting",
+        "#mindsetshift",
+        "#life",
+        "#dailyreflection",
+        "#disciplineequalsfreedom",
+        "#wisdom",
+        "#innerstillness",
+        "#meaningfullife",
+        "#positivity",
+        "#softstrength",
+        "#reflectivewriting",
+        "#growth",
+        "#glimpseofthoughts",
+        "#modernwisdom",
+        "#quotes",
+        "#quietwisdom",
+        "#quotesdaily",
+        "#inspiration",
+        "#editorialquotes",
+        "#lifeinwords"
+      ],
+      "image": "output/2026-12-03-night-47168085869-1.png",
+      "video": "output/2026-12-03-night-47168085869-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-03T17:56:34+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18031193699863739",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

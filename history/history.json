@@ -7782,6 +7782,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-03",
+      "quote": {
+        "text": "You do not owe endless access because someone once supported you. Gratitude can be real without becoming a lifetime contract against your own judgment.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#dailyreflection",
+        "#disciplineequalsfreedom",
+        "#inspiration",
+        "#innerstillness",
+        "#meaningfullife",
+        "#motivation",
+        "#softstrength",
+        "#reflectivewriting",
+        "#mindfulness",
+        "#glimpseofthoughts",
+        "#modernwisdom",
+        "#success",
+        "#quietwisdom",
+        "#quotesdaily",
+        "#love",
+        "#editorialquotes",
+        "#lifeinwords",
+        "#life",
+        "#thoughtfulwords",
+        "#deepquotes"
+      ],
+      "image": "output/2026-12-03-evening-47111137300-1.png",
+      "video": "output/2026-12-03-evening-47111137300-1-reel.mp4",
+      "audio": "Audio/ReelAudio-86980.mp3",
+      "audio_index": 4,
+      "generated_at": "2026-12-03T13:00:18+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18104070389536055",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

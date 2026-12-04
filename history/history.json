@@ -7923,6 +7923,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-05",
+      "quote": {
+        "text": "The conversation keeps ending badly because you keep bringing new words to a person who has already decided that your experience is an accusation.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#innerstillness",
+        "#deepquotes",
+        "#mindfulness",
+        "#softstrength",
+        "#selfgrowthjourney",
+        "#success",
+        "#glimpseofthoughts",
+        "#intentionalliving",
+        "#love",
+        "#quietwisdom",
+        "#mindsetshift",
+        "#life",
+        "#editorialquotes",
+        "#disciplineequalsfreedom",
+        "#wisdom",
+        "#thoughtfulwords",
+        "#meaningfullife",
+        "#positivity",
+        "#mindfulwriting",
+        "#reflectivewriting"
+      ],
+      "image": "output/2026-12-05-evening-47408985228-1.png",
+      "video": "output/2026-12-05-evening-47408985228-1-reel.mp4",
+      "audio": "Audio/ReelAudio-36387.mp3",
+      "audio_index": 2,
+      "generated_at": "2026-12-04T19:30:34+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "17987279081900772",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

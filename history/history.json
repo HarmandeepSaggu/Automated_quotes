@@ -7970,6 +7970,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-05",
+      "quote": {
+        "text": "You do not need proof of betrayal to admit that trust no longer feels safe. Your body can notice a pattern before your mind builds a case.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#dailyreflection",
+        "#modernwisdom",
+        "#life",
+        "#innerstillness",
+        "#quotesdaily",
+        "#wisdom",
+        "#softstrength",
+        "#lifeinwords",
+        "#positivity",
+        "#glimpseofthoughts",
+        "#deepquotes",
+        "#growth",
+        "#quietwisdom",
+        "#selfgrowthjourney",
+        "#quotes",
+        "#editorialquotes",
+        "#intentionalliving",
+        "#inspiration",
+        "#thoughtfulwords",
+        "#mindsetshift"
+      ],
+      "image": "output/2026-12-05-night-47443322236-1.png",
+      "video": "output/2026-12-05-night-47443322236-1-reel.mp4",
+      "audio": "Audio/ReelAudio-5731.mp3",
+      "audio_index": 3,
+      "generated_at": "2026-12-04T23:02:11+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18154609966553879",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

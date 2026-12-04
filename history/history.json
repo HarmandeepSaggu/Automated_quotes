@@ -7876,6 +7876,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-04",
+      "quote": {
+        "text": "It is possible to feel loved and lonely in the same relationship. Someone can care about you without knowing how to meet you where you actually are.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#glimpseofthoughts",
+        "#mindsetshift",
+        "#success",
+        "#quietwisdom",
+        "#disciplineequalsfreedom",
+        "#love",
+        "#editorialquotes",
+        "#meaningfullife",
+        "#life",
+        "#thoughtfulwords",
+        "#reflectivewriting",
+        "#wisdom",
+        "#mindfulwriting",
+        "#modernwisdom",
+        "#positivity",
+        "#dailyreflection",
+        "#quotesdaily",
+        "#growth",
+        "#innerstillness",
+        "#lifeinwords"
+      ],
+      "image": "output/2026-12-04-morning-47279724982-1.png",
+      "video": "output/2026-12-04-morning-47279724982-1-reel.mp4",
+      "audio": "Audio/ReelAudio-20992.mp3",
+      "audio_index": 1,
+      "generated_at": "2026-12-04T06:14:14+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "17900994444654734",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

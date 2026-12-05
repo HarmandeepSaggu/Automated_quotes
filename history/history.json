@@ -8017,6 +8017,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-05",
+      "quote": {
+        "text": "Some connections are held together by shared history and mutual fear. Remove the fear, and the history may not be enough to keep choosing one another.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#thoughtfulwords",
+        "#mindsetshift",
+        "#positivity",
+        "#mindfulwriting",
+        "#disciplineequalsfreedom",
+        "#growth",
+        "#dailyreflection",
+        "#meaningfullife",
+        "#quotes",
+        "#innerstillness",
+        "#reflectivewriting",
+        "#inspiration",
+        "#softstrength",
+        "#modernwisdom",
+        "#motivation",
+        "#glimpseofthoughts",
+        "#quotesdaily",
+        "#mindfulness",
+        "#quietwisdom",
+        "#lifeinwords"
+      ],
+      "image": "output/2026-12-05-morning-47531570766-1.png",
+      "video": "output/2026-12-05-morning-47531570766-1-reel.mp4",
+      "audio": "Audio/ReelAudio-86980.mp3",
+      "audio_index": 4,
+      "generated_at": "2026-12-05T14:37:36+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18090132842703620",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

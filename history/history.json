@@ -8252,6 +8252,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-07",
+      "quote": {
+        "text": "Some people only know how to love you when they are needed. Your independence can reveal whether their care was affection or a role they enjoyed playing.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#dailyreflection",
+        "#modernwisdom",
+        "#quotes",
+        "#innerstillness",
+        "#quotesdaily",
+        "#inspiration",
+        "#softstrength",
+        "#lifeinwords",
+        "#motivation",
+        "#glimpseofthoughts",
+        "#deepquotes",
+        "#mindfulness",
+        "#quietwisdom",
+        "#selfgrowthjourney",
+        "#success",
+        "#editorialquotes",
+        "#intentionalliving",
+        "#love",
+        "#thoughtfulwords",
+        "#mindsetshift"
+      ],
+      "image": "output/2026-12-07-night-47711564860-1.png",
+      "video": "output/2026-12-07-night-47711564860-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-06T22:41:08+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Sunday, 06-Dec-26 14:41:09 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A9s3F1iIYXnhHy7SrQMTE5b\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

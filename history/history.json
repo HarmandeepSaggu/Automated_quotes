@@ -8299,6 +8299,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-07",
+      "quote": {
+        "text": "The relationship did not fail because you finally asked for clarity. It became clear that it could not survive the question.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#softstrength",
+        "#meaningfullife",
+        "#mindfulness",
+        "#glimpseofthoughts",
+        "#reflectivewriting",
+        "#success",
+        "#quietwisdom",
+        "#modernwisdom",
+        "#love",
+        "#editorialquotes",
+        "#quotesdaily",
+        "#life",
+        "#thoughtfulwords",
+        "#lifeinwords",
+        "#wisdom",
+        "#mindfulwriting",
+        "#deepquotes",
+        "#positivity",
+        "#dailyreflection",
+        "#selfgrowthjourney"
+      ],
+      "image": "output/2026-12-07-morning-47878490948-1.png",
+      "video": "output/2026-12-07-morning-47878490948-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-07T17:25:19+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Monday, 07-Dec-26 09:25:20 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Aj2klmQjhbVsAyVdra4rKAm\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

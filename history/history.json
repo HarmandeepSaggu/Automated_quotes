@@ -8346,6 +8346,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-08",
+      "quote": {
+        "text": "You can be grateful for the years without wanting another one like them. A past that mattered is not automatically a future you should repeat.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#mindfulwriting",
+        "#deepquotes",
+        "#wisdom",
+        "#dailyreflection",
+        "#selfgrowthjourney",
+        "#positivity",
+        "#innerstillness",
+        "#intentionalliving",
+        "#growth",
+        "#softstrength",
+        "#mindsetshift",
+        "#quotes",
+        "#glimpseofthoughts",
+        "#disciplineequalsfreedom",
+        "#inspiration",
+        "#quietwisdom",
+        "#meaningfullife",
+        "#motivation",
+        "#editorialquotes",
+        "#reflectivewriting"
+      ],
+      "image": "output/2026-12-08-evening-47951274150-1.png",
+      "video": "output/2026-12-08-evening-47951274150-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-08T00:10:35+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Monday, 07-Dec-26 16:10:36 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ab6kgcdmooIvFYdNC5OotsA\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

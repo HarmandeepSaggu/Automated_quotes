@@ -8393,6 +8393,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-08",
+      "quote": {
+        "text": "There is a version of loneliness that feels cleaner than being misunderstood in a room where everyone insists they know you.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#innerstillness",
+        "#lifeinwords",
+        "#quotes",
+        "#softstrength",
+        "#deepquotes",
+        "#inspiration",
+        "#glimpseofthoughts",
+        "#selfgrowthjourney",
+        "#motivation",
+        "#quietwisdom",
+        "#intentionalliving",
+        "#mindfulness",
+        "#editorialquotes",
+        "#mindsetshift",
+        "#success",
+        "#thoughtfulwords",
+        "#disciplineequalsfreedom",
+        "#love",
+        "#mindfulwriting",
+        "#meaningfullife"
+      ],
+      "image": "output/2026-12-08-night-47989742127-1.png",
+      "video": "output/2026-12-08-night-47989742127-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-08T04:51:48+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Monday, 07-Dec-26 20:51:50 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AvsFakEMqj4ick9zdILLF8Y\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

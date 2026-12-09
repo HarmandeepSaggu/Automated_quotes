@@ -8534,6 +8534,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-09",
+      "quote": {
+        "text": "You cannot negotiate someone into valuing what they keep taking for granted. A request can reveal a need; it cannot manufacture regard.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#innerstillness",
+        "#modernwisdom",
+        "#inspiration",
+        "#softstrength",
+        "#quotesdaily",
+        "#motivation",
+        "#glimpseofthoughts",
+        "#lifeinwords",
+        "#mindfulness",
+        "#quietwisdom",
+        "#deepquotes",
+        "#success",
+        "#editorialquotes",
+        "#selfgrowthjourney",
+        "#love",
+        "#thoughtfulwords",
+        "#intentionalliving",
+        "#life",
+        "#mindfulwriting",
+        "#mindsetshift"
+      ],
+      "image": "output/2026-12-09-night-48207230290-1.png",
+      "video": "output/2026-12-09-night-48207230290-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-09T01:43:38+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Tuesday, 08-Dec-26 17:43:40 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ABiIz4UyE7Ta1xXpkYdRNDy\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

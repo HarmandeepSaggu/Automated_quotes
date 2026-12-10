@@ -8628,6 +8628,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-10",
+      "quote": {
+        "text": "The person you keep defending may not recognize how often you are asking other people to explain away what you already know hurts.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#mindfulwriting",
+        "#disciplineequalsfreedom",
+        "#inspiration",
+        "#dailyreflection",
+        "#meaningfullife",
+        "#motivation",
+        "#innerstillness",
+        "#reflectivewriting",
+        "#mindfulness",
+        "#softstrength",
+        "#modernwisdom",
+        "#success",
+        "#glimpseofthoughts",
+        "#quotesdaily",
+        "#love",
+        "#quietwisdom",
+        "#lifeinwords",
+        "#life",
+        "#editorialquotes",
+        "#deepquotes"
+      ],
+      "image": "output/2026-12-10-evening-48446270457-1.png",
+      "video": "output/2026-12-10-evening-48446270457-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-10T01:11:42+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Wednesday, 09-Dec-26 17:11:43 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AB7kogQSF4yzKbhzWx0cjc9\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

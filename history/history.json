@@ -8675,6 +8675,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-10",
+      "quote": {
+        "text": "You do not need to hate someone to stop trusting them. Disappointment is enough information when the same promise keeps arriving without change.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#thoughtfulwords",
+        "#meaningfullife",
+        "#success",
+        "#mindfulwriting",
+        "#reflectivewriting",
+        "#love",
+        "#dailyreflection",
+        "#modernwisdom",
+        "#life",
+        "#innerstillness",
+        "#quotesdaily",
+        "#wisdom",
+        "#softstrength",
+        "#lifeinwords",
+        "#positivity",
+        "#glimpseofthoughts",
+        "#deepquotes",
+        "#growth",
+        "#quietwisdom",
+        "#selfgrowthjourney"
+      ],
+      "image": "output/2026-12-10-night-48484956907-1.png",
+      "video": "output/2026-12-10-night-48484956907-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-10T06:08:52+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Wednesday, 09-Dec-26 22:08:54 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AGS8_hqg8H8dWVRF_e88HiH\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

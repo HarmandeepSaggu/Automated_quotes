@@ -8722,6 +8722,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-11",
+      "quote": {
+        "text": "Love can make a person generous with explanations and poor at noticing that they are the only one still doing the explaining.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#softstrength",
+        "#reflectivewriting",
+        "#inspiration",
+        "#glimpseofthoughts",
+        "#modernwisdom",
+        "#motivation",
+        "#quietwisdom",
+        "#quotesdaily",
+        "#mindfulness",
+        "#editorialquotes",
+        "#lifeinwords",
+        "#success",
+        "#thoughtfulwords",
+        "#deepquotes",
+        "#love",
+        "#mindfulwriting",
+        "#selfgrowthjourney",
+        "#life",
+        "#dailyreflection",
+        "#intentionalliving"
+      ],
+      "image": "output/2026-12-11-morning-48648470620-1.png",
+      "video": "output/2026-12-11-morning-48648470620-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-10T21:11:28+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Thursday, 10-Dec-26 13:11:29 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AAIsxYnsOi3Y44ZSG5VGiuf\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

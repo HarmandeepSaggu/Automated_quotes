@@ -8816,6 +8816,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-11",
+      "quote": {
+        "text": "You can care about someone's healing without volunteering to be hurt while they learn how to treat people. Compassion needs a boundary to remain compassion.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#quietwisdom",
+        "#selfgrowthjourney",
+        "#love",
+        "#editorialquotes",
+        "#intentionalliving",
+        "#life",
+        "#thoughtfulwords",
+        "#mindsetshift",
+        "#wisdom",
+        "#mindfulwriting",
+        "#disciplineequalsfreedom",
+        "#positivity",
+        "#dailyreflection",
+        "#meaningfullife",
+        "#growth",
+        "#innerstillness",
+        "#reflectivewriting",
+        "#quotes",
+        "#softstrength",
+        "#modernwisdom"
+      ],
+      "image": "output/2026-12-11-night-48740595843-1.png",
+      "video": "output/2026-12-11-night-48740595843-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-11T07:57:49+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Thursday, 10-Dec-26 23:57:50 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AQlssJ-mod7E9Y-Ofxd_2tV\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

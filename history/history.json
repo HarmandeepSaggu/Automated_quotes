@@ -8910,6 +8910,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-12",
+      "quote": {
+        "text": "Some people hear your boundary as rejection because access was the closest form of love they were willing to offer.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#dailyreflection",
+        "#mindsetshift",
+        "#growth",
+        "#innerstillness",
+        "#disciplineequalsfreedom",
+        "#quotes",
+        "#softstrength",
+        "#meaningfullife",
+        "#inspiration",
+        "#glimpseofthoughts",
+        "#reflectivewriting",
+        "#motivation",
+        "#quietwisdom",
+        "#modernwisdom",
+        "#mindfulness",
+        "#editorialquotes",
+        "#quotesdaily",
+        "#success",
+        "#thoughtfulwords",
+        "#lifeinwords"
+      ],
+      "image": "output/2026-12-12-evening-48927425014-1.png",
+      "video": "output/2026-12-12-evening-48927425014-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-12T03:51:19+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Friday, 11-Dec-26 19:51:20 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AgMAti8oXOqdTs74a-pSUgl\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

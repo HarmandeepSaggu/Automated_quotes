@@ -8957,6 +8957,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-12",
+      "quote": {
+        "text": "You are not difficult for wanting consistency. It only feels excessive when you have spent years making excuses for its absence.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#glimpseofthoughts",
+        "#selfgrowthjourney",
+        "#life",
+        "#quietwisdom",
+        "#intentionalliving",
+        "#wisdom",
+        "#editorialquotes",
+        "#mindsetshift",
+        "#positivity",
+        "#thoughtfulwords",
+        "#disciplineequalsfreedom",
+        "#growth",
+        "#mindfulwriting",
+        "#meaningfullife",
+        "#quotes",
+        "#dailyreflection",
+        "#reflectivewriting",
+        "#inspiration",
+        "#innerstillness",
+        "#modernwisdom"
+      ],
+      "image": "output/2026-12-12-night-48950281525-1.png",
+      "video": "output/2026-12-12-night-48950281525-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-12T08:04:46+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Saturday, 12-Dec-26 00:04:48 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AaWhlwK1jJ6d_x4lYG4xWKE\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

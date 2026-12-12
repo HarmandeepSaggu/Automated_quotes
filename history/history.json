@@ -9004,6 +9004,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-13",
+      "quote": {
+        "text": "The hardest friendship to release may be the one that contains your most familiar memories but none of the person you are now.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#softstrength",
+        "#deepquotes",
+        "#motivation",
+        "#glimpseofthoughts",
+        "#selfgrowthjourney",
+        "#mindfulness",
+        "#quietwisdom",
+        "#intentionalliving",
+        "#success",
+        "#editorialquotes",
+        "#mindsetshift",
+        "#love",
+        "#thoughtfulwords",
+        "#disciplineequalsfreedom",
+        "#life",
+        "#mindfulwriting",
+        "#meaningfullife",
+        "#wisdom",
+        "#dailyreflection",
+        "#reflectivewriting"
+      ],
+      "image": "output/2026-12-13-morning-49025288907-1.png",
+      "video": "output/2026-12-13-morning-49025288907-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-12T20:56:51+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Saturday, 12-Dec-26 12:56:52 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A_5vweLY9O-ilDy1RcQNsPP\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

@@ -9145,6 +9145,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-14",
+      "quote": {
+        "text": "You can be surrounded by affection and still feel unseen if everyone loves the role you play instead of asking what the role costs.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#innerstillness",
+        "#disciplineequalsfreedom",
+        "#love",
+        "#softstrength",
+        "#meaningfullife",
+        "#life",
+        "#glimpseofthoughts",
+        "#reflectivewriting",
+        "#wisdom",
+        "#quietwisdom",
+        "#modernwisdom",
+        "#positivity",
+        "#editorialquotes",
+        "#quotesdaily",
+        "#growth",
+        "#thoughtfulwords",
+        "#lifeinwords",
+        "#quotes",
+        "#mindfulwriting",
+        "#deepquotes"
+      ],
+      "image": "output/2026-12-14-morning-49158063745-1.png",
+      "video": "output/2026-12-14-morning-49158063745-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-13T20:12:37+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Sunday, 13-Dec-26 12:12:38 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ASLJi0ivFLGZJy0logSof1A\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

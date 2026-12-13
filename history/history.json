@@ -9051,6 +9051,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-13",
+      "quote": {
+        "text": "A person can be important to your story and still be unsafe for the next part. Meaning does not cancel danger.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#dailyreflection",
+        "#disciplineequalsfreedom",
+        "#motivation",
+        "#innerstillness",
+        "#meaningfullife",
+        "#mindfulness",
+        "#softstrength",
+        "#reflectivewriting",
+        "#success",
+        "#glimpseofthoughts",
+        "#modernwisdom",
+        "#love",
+        "#quietwisdom",
+        "#quotesdaily",
+        "#life",
+        "#editorialquotes",
+        "#lifeinwords",
+        "#wisdom",
+        "#thoughtfulwords",
+        "#deepquotes"
+      ],
+      "image": "output/2026-12-13-evening-49056555364-1.png",
+      "video": "output/2026-12-13-evening-49056555364-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-13T02:29:09+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Saturday, 12-Dec-26 18:29:10 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AvGYwUaI_pTqB8YCYg7TBJ9\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

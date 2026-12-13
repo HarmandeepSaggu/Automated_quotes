@@ -9098,6 +9098,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-13",
+      "quote": {
+        "text": "There is no perfect explanation that makes a grieving person miss someone less. Sometimes the heart keeps the loss without needing the story to improve.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#innerstillness",
+        "#quotesdaily",
+        "#success",
+        "#softstrength",
+        "#lifeinwords",
+        "#love",
+        "#glimpseofthoughts",
+        "#deepquotes",
+        "#life",
+        "#quietwisdom",
+        "#selfgrowthjourney",
+        "#wisdom",
+        "#editorialquotes",
+        "#intentionalliving",
+        "#positivity",
+        "#thoughtfulwords",
+        "#mindsetshift",
+        "#growth",
+        "#mindfulwriting",
+        "#disciplineequalsfreedom"
+      ],
+      "image": "output/2026-12-13-night-49075843174-1.png",
+      "video": "output/2026-12-13-night-49075843174-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-13T06:17:16+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Saturday, 12-Dec-26 22:17:18 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ARWQkp4sttmmOYjMO4xp9tP\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

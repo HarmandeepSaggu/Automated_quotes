@@ -9192,6 +9192,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-14",
+      "quote": {
+        "text": "The relief after a relationship ends can bring its own guilt. You may mourn the person and still sleep better without the tension.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#dailyreflection",
+        "#reflectivewriting",
+        "#mindfulness",
+        "#innerstillness",
+        "#modernwisdom",
+        "#success",
+        "#softstrength",
+        "#quotesdaily",
+        "#love",
+        "#glimpseofthoughts",
+        "#lifeinwords",
+        "#life",
+        "#quietwisdom",
+        "#deepquotes",
+        "#wisdom",
+        "#editorialquotes",
+        "#selfgrowthjourney",
+        "#positivity",
+        "#thoughtfulwords",
+        "#intentionalliving"
+      ],
+      "image": "output/2026-12-14-evening-49197123592-1.png",
+      "video": "output/2026-12-14-evening-49197123592-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-14T02:15:20+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Sunday, 13-Dec-26 18:15:21 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AncaoLTrBj_adg4-Qj-zBVw\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

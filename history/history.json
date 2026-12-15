@@ -9333,6 +9333,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-15",
+      "quote": {
+        "text": "Failure becomes harder to survive when your identity depends on looking capable. The mistake hurts once; hiding it from yourself can keep hurting for years.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#dailyreflection",
+        "#reflectivewriting",
+        "#quotes",
+        "#innerstillness",
+        "#modernwisdom",
+        "#inspiration",
+        "#softstrength",
+        "#quotesdaily",
+        "#motivation",
+        "#glimpseofthoughts",
+        "#lifeinwords",
+        "#mindfulness",
+        "#quietwisdom",
+        "#deepquotes",
+        "#success",
+        "#editorialquotes",
+        "#selfgrowthjourney",
+        "#love",
+        "#thoughtfulwords",
+        "#intentionalliving"
+      ],
+      "image": "output/2026-12-15-evening-49494145942-1.png",
+      "video": "output/2026-12-15-evening-49494145942-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-15T08:06:56+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Tuesday, 15-Dec-26 00:06:57 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AhhBpLUJWSEMgWkQ1-J1cGq\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

@@ -9662,6 +9662,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-17",
+      "quote": {
+        "text": "You do not need to make peace with every choice immediately. Sometimes peace begins with no longer making the past argue its case every morning.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#softstrength",
+        "#mindsetshift",
+        "#quotes",
+        "#glimpseofthoughts",
+        "#disciplineequalsfreedom",
+        "#inspiration",
+        "#quietwisdom",
+        "#meaningfullife",
+        "#motivation",
+        "#editorialquotes",
+        "#reflectivewriting",
+        "#mindfulness",
+        "#thoughtfulwords",
+        "#modernwisdom",
+        "#success",
+        "#mindfulwriting",
+        "#quotesdaily",
+        "#love",
+        "#dailyreflection",
+        "#lifeinwords"
+      ],
+      "image": "output/2026-12-17-evening-49892514894-1.png",
+      "video": "output/2026-12-17-evening-49892514894-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-16T20:05:42+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Wednesday, 16-Dec-26 12:05:43 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A4op06VUwWr1BSCLFjef4jG\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

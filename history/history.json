@@ -9568,6 +9568,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-16",
+      "quote": {
+        "text": "Some mistakes keep returning because the lesson is not information. It is the limit you were hoping not to have to accept.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#quietwisdom",
+        "#deepquotes",
+        "#love",
+        "#editorialquotes",
+        "#selfgrowthjourney",
+        "#life",
+        "#thoughtfulwords",
+        "#intentionalliving",
+        "#wisdom",
+        "#mindfulwriting",
+        "#mindsetshift",
+        "#positivity",
+        "#dailyreflection",
+        "#disciplineequalsfreedom",
+        "#growth",
+        "#innerstillness",
+        "#meaningfullife",
+        "#quotes",
+        "#softstrength",
+        "#reflectivewriting"
+      ],
+      "image": "output/2026-12-16-night-49745545878-1.png",
+      "video": "output/2026-12-16-night-49745545878-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-16T07:38:24+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Tuesday, 15-Dec-26 23:38:25 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A-6EYnxDbTcnPgKvvGBI2t6\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

@@ -9474,6 +9474,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-16",
+      "quote": {
+        "text": "The life you envy from a distance may contain the exact kind of exhaustion you have been trying to escape. A different view does not reveal the full cost.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#editorialquotes",
+        "#reflectivewriting",
+        "#quotes",
+        "#thoughtfulwords",
+        "#modernwisdom",
+        "#inspiration",
+        "#mindfulwriting",
+        "#quotesdaily",
+        "#motivation",
+        "#dailyreflection",
+        "#lifeinwords",
+        "#mindfulness",
+        "#innerstillness",
+        "#deepquotes",
+        "#success",
+        "#softstrength",
+        "#selfgrowthjourney",
+        "#love",
+        "#glimpseofthoughts",
+        "#intentionalliving"
+      ],
+      "image": "output/2026-12-16-morning-49692812206-1.png",
+      "video": "output/2026-12-16-morning-49692812206-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-16T01:27:05+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Tuesday, 15-Dec-26 17:27:06 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AzAmnkTTO9LiGpT-GpZ9Zwd\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

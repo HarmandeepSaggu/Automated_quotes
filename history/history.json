@@ -9521,6 +9521,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-16",
+      "quote": {
+        "text": "You are not behind because someone else's timeline looks complete. You are seeing their selected evidence beside your unedited experience, which is not a fair comparison.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#editorialquotes",
+        "#intentionalliving",
+        "#life",
+        "#thoughtfulwords",
+        "#mindsetshift",
+        "#wisdom",
+        "#mindfulwriting",
+        "#disciplineequalsfreedom",
+        "#positivity",
+        "#dailyreflection",
+        "#meaningfullife",
+        "#growth",
+        "#innerstillness",
+        "#reflectivewriting",
+        "#quotes",
+        "#softstrength",
+        "#modernwisdom",
+        "#inspiration",
+        "#glimpseofthoughts",
+        "#quotesdaily"
+      ],
+      "image": "output/2026-12-16-evening-49721887068-1.png",
+      "video": "output/2026-12-16-evening-49721887068-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-16T04:53:59+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Tuesday, 15-Dec-26 20:54:00 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AL7iinqur-BpDnT1BfzEMHF\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

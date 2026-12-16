@@ -9615,6 +9615,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-16",
+      "quote": {
+        "text": "Being disappointed in yourself can become a private form of vanity. You expected a flawless version, then made the failure about how special you thought you were.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#softstrength",
+        "#lifeinwords",
+        "#inspiration",
+        "#glimpseofthoughts",
+        "#deepquotes",
+        "#motivation",
+        "#quietwisdom",
+        "#selfgrowthjourney",
+        "#mindfulness",
+        "#editorialquotes",
+        "#intentionalliving",
+        "#success",
+        "#thoughtfulwords",
+        "#mindsetshift",
+        "#love",
+        "#mindfulwriting",
+        "#disciplineequalsfreedom",
+        "#life",
+        "#dailyreflection",
+        "#meaningfullife"
+      ],
+      "image": "output/2026-12-16-morning-49843099597-1.png",
+      "video": "output/2026-12-16-morning-49843099597-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-16T16:13:40+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Wednesday, 16-Dec-26 08:13:41 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A8ARG422O3yEu7DPjdBCmGT\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

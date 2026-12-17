@@ -9850,6 +9850,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-18",
+      "quote": {
+        "text": "You cannot measure your worth by how quickly you recover. Some losses change your pace because pretending they did not matter would cost even more.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#glimpseofthoughts",
+        "#mindsetshift",
+        "#motivation",
+        "#quietwisdom",
+        "#disciplineequalsfreedom",
+        "#mindfulness",
+        "#editorialquotes",
+        "#meaningfullife",
+        "#success",
+        "#thoughtfulwords",
+        "#reflectivewriting",
+        "#love",
+        "#mindfulwriting",
+        "#modernwisdom",
+        "#life",
+        "#dailyreflection",
+        "#quotesdaily",
+        "#wisdom",
+        "#innerstillness",
+        "#lifeinwords"
+      ],
+      "image": "output/2026-12-18-night-50149244620-1.png",
+      "video": "output/2026-12-18-night-50149244620-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-17T20:23:06+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Thursday, 17-Dec-26 12:23:08 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AWcrqXBF5CJj_eUw9goddAI\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

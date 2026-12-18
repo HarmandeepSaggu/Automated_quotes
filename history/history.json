@@ -9944,6 +9944,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-18",
+      "quote": {
+        "text": "A fresh start is not always a new place. Sometimes it is the first day in the old place when you stop negotiating against what you know.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#softstrength",
+        "#disciplineequalsfreedom",
+        "#motivation",
+        "#glimpseofthoughts",
+        "#meaningfullife",
+        "#mindfulness",
+        "#quietwisdom",
+        "#reflectivewriting",
+        "#success",
+        "#editorialquotes",
+        "#modernwisdom",
+        "#love",
+        "#thoughtfulwords",
+        "#quotesdaily",
+        "#life",
+        "#mindfulwriting",
+        "#lifeinwords",
+        "#wisdom",
+        "#dailyreflection",
+        "#deepquotes"
+      ],
+      "image": "output/2026-12-18-evening-50339152153-1.png",
+      "video": "output/2026-12-18-evening-50339152153-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-18T16:33:01+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Friday, 18-Dec-26 08:33:02 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ap4cp0CsfBaaNTn2i6fu79o\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

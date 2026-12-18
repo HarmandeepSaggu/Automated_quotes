@@ -9897,6 +9897,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-18",
+      "quote": {
+        "text": "Sometimes the truth arrives as a loss of interest. The thing you kept defending stops requiring an argument before you admit it no longer fits.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#quietwisdom",
+        "#reflectivewriting",
+        "#positivity",
+        "#editorialquotes",
+        "#modernwisdom",
+        "#growth",
+        "#thoughtfulwords",
+        "#quotesdaily",
+        "#quotes",
+        "#mindfulwriting",
+        "#lifeinwords",
+        "#inspiration",
+        "#dailyreflection",
+        "#deepquotes",
+        "#motivation",
+        "#innerstillness",
+        "#selfgrowthjourney",
+        "#mindfulness",
+        "#softstrength",
+        "#intentionalliving"
+      ],
+      "image": "output/2026-12-18-morning-50286310740-1.png",
+      "video": "output/2026-12-18-morning-50286310740-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-18T11:31:37+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Friday, 18-Dec-26 03:31:39 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AhfcYHPnfkL7fJsw9eoU8IM\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

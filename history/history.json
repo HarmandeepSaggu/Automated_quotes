@@ -10085,6 +10085,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-19",
+      "quote": {
+        "text": "You can be proud of your resilience and tired of needing it. Strength is not a reason to keep accepting what keeps demanding strength.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#dailyreflection",
+        "#reflectivewriting",
+        "#life",
+        "#innerstillness",
+        "#modernwisdom",
+        "#wisdom",
+        "#softstrength",
+        "#quotesdaily",
+        "#positivity",
+        "#glimpseofthoughts",
+        "#lifeinwords",
+        "#growth",
+        "#quietwisdom",
+        "#deepquotes",
+        "#quotes",
+        "#editorialquotes",
+        "#selfgrowthjourney",
+        "#inspiration",
+        "#thoughtfulwords",
+        "#intentionalliving"
+      ],
+      "image": "output/2026-12-19-evening-50506018967-1.png",
+      "video": "output/2026-12-19-evening-50506018967-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-19T15:39:08+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Saturday, 19-Dec-26 07:39:09 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Am3PiQ9SsrW95rSGzjNhtw4\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

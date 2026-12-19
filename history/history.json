@@ -10038,6 +10038,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-19",
+      "quote": {
+        "text": "The future does not need the version of you who survived everything by staying busy. Some parts of your next life will require you to be reachable.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#mindfulwriting",
+        "#disciplineequalsfreedom",
+        "#life",
+        "#dailyreflection",
+        "#meaningfullife",
+        "#wisdom",
+        "#innerstillness",
+        "#reflectivewriting",
+        "#positivity",
+        "#softstrength",
+        "#modernwisdom",
+        "#growth",
+        "#glimpseofthoughts",
+        "#quotesdaily",
+        "#quotes",
+        "#quietwisdom",
+        "#lifeinwords",
+        "#inspiration",
+        "#editorialquotes",
+        "#deepquotes"
+      ],
+      "image": "output/2026-12-19-morning-50478781686-1.png",
+      "video": "output/2026-12-19-morning-50478781686-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-19T10:55:57+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": false,
+          "message": "HTTP 400: {\"error\":{\"message\":\"Error validating access token: Session has expired on Saturday, 05-Dec-26 10:55:26 PST. The current time is Saturday, 19-Dec-26 02:55:59 PST.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"ANygXcfZ8VXFhF8pYkwO2rA\"}}",
+          "external_id": null,
+          "details": {}
+        }
+      ],
+      "status": "posting_failed"
     }
   ]
 }

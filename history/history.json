@@ -10179,6 +10179,53 @@
         }
       ],
       "status": "posting_failed"
+    },
+    {
+      "date": "2026-12-20",
+      "quote": {
+        "text": "You will not always recognize growth while it is happening. Sometimes it looks like less intensity, fewer explanations, and a decision that leaves you strangely calm.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#mindfulwriting",
+        "#quotesdaily",
+        "#success",
+        "#dailyreflection",
+        "#lifeinwords",
+        "#love",
+        "#innerstillness",
+        "#deepquotes",
+        "#life",
+        "#softstrength",
+        "#selfgrowthjourney",
+        "#wisdom",
+        "#glimpseofthoughts",
+        "#intentionalliving",
+        "#positivity",
+        "#quietwisdom",
+        "#mindsetshift",
+        "#growth",
+        "#editorialquotes",
+        "#disciplineequalsfreedom"
+      ],
+      "image": "output/2026-12-20-morning-50542984512-1.png",
+      "video": "output/2026-12-20-morning-50542984512-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-19T21:39:17+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18185701030441520",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

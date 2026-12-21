@@ -10414,6 +10414,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-22",
+      "quote": {
+        "text": "A hard truth becomes less frightening when you stop demanding that it also be fair. Reality does not become kinder because you found a better argument.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#softstrength",
+        "#modernwisdom",
+        "#growth",
+        "#glimpseofthoughts",
+        "#quotesdaily",
+        "#quotes",
+        "#quietwisdom",
+        "#lifeinwords",
+        "#inspiration",
+        "#editorialquotes",
+        "#deepquotes",
+        "#motivation",
+        "#thoughtfulwords",
+        "#selfgrowthjourney",
+        "#mindfulness",
+        "#mindfulwriting",
+        "#intentionalliving",
+        "#success",
+        "#dailyreflection",
+        "#mindsetshift"
+      ],
+      "image": "output/2026-12-22-evening-50886383769-1.png",
+      "video": "output/2026-12-22-evening-50886383769-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-21T19:59:25+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18084109394406616",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

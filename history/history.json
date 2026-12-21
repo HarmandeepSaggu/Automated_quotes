@@ -10367,6 +10367,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-21",
+      "quote": {
+        "text": "The story you tell about your past should not require you to remain loyal to your pain. You are allowed to remember accurately without living there.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#innerstillness",
+        "#selfgrowthjourney",
+        "#love",
+        "#softstrength",
+        "#intentionalliving",
+        "#life",
+        "#glimpseofthoughts",
+        "#mindsetshift",
+        "#wisdom",
+        "#quietwisdom",
+        "#disciplineequalsfreedom",
+        "#positivity",
+        "#editorialquotes",
+        "#meaningfullife",
+        "#growth",
+        "#thoughtfulwords",
+        "#reflectivewriting",
+        "#quotes",
+        "#mindfulwriting",
+        "#modernwisdom"
+      ],
+      "image": "output/2026-12-21-morning-50810544823-1.png",
+      "video": "output/2026-12-21-morning-50810544823-1-reel.mp4",
+      "audio": "Audio/ReelAudio-86980.mp3",
+      "audio_index": 4,
+      "generated_at": "2026-12-21T13:25:01+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18100798343674525",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

@@ -10461,6 +10461,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-22",
+      "quote": {
+        "text": "You can want closure and still never receive a conversation that makes the ending feel deserved. Some doors close without offering a final sentence.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#innerstillness",
+        "#deepquotes",
+        "#wisdom",
+        "#softstrength",
+        "#selfgrowthjourney",
+        "#positivity",
+        "#glimpseofthoughts",
+        "#intentionalliving",
+        "#growth",
+        "#quietwisdom",
+        "#mindsetshift",
+        "#quotes",
+        "#editorialquotes",
+        "#disciplineequalsfreedom",
+        "#inspiration",
+        "#thoughtfulwords",
+        "#meaningfullife",
+        "#motivation",
+        "#mindfulwriting",
+        "#reflectivewriting"
+      ],
+      "image": "output/2026-12-22-night-50918909634-1.png",
+      "video": "output/2026-12-22-night-50918909634-1-reel.mp4",
+      "audio": "Audio/ReelAudio-20992.mp3",
+      "audio_index": 1,
+      "generated_at": "2026-12-21T22:52:28+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18122646158165296",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

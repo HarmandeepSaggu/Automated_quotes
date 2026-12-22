@@ -10555,6 +10555,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-22",
+      "quote": {
+        "text": "Not every lost year was wasted. Some years taught you precisely what you could no longer pretend was acceptable, and that knowledge can change everything after them.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#innerstillness",
+        "#deepquotes",
+        "#success",
+        "#softstrength",
+        "#selfgrowthjourney",
+        "#love",
+        "#glimpseofthoughts",
+        "#intentionalliving",
+        "#life",
+        "#quietwisdom",
+        "#mindsetshift",
+        "#wisdom",
+        "#editorialquotes",
+        "#disciplineequalsfreedom",
+        "#positivity",
+        "#thoughtfulwords",
+        "#meaningfullife",
+        "#growth",
+        "#mindfulwriting",
+        "#reflectivewriting"
+      ],
+      "image": "output/2026-12-22-evening-51127138974-1.png",
+      "video": "output/2026-12-22-evening-51127138974-1-reel.mp4",
+      "audio": "Audio/ReelAudio-5731.mp3",
+      "audio_index": 3,
+      "generated_at": "2026-12-22T17:46:37+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18084159929419878",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

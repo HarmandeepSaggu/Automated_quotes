@@ -10508,6 +10508,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-22",
+      "quote": {
+        "text": "The version of you who stayed too long was not stupid. They were trying to protect something they believed would become worth the cost.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#softstrength",
+        "#mindsetshift",
+        "#quotes",
+        "#glimpseofthoughts",
+        "#disciplineequalsfreedom",
+        "#inspiration",
+        "#quietwisdom",
+        "#meaningfullife",
+        "#motivation",
+        "#editorialquotes",
+        "#reflectivewriting",
+        "#mindfulness",
+        "#thoughtfulwords",
+        "#modernwisdom",
+        "#success",
+        "#mindfulwriting",
+        "#quotesdaily",
+        "#love",
+        "#dailyreflection",
+        "#lifeinwords"
+      ],
+      "image": "output/2026-12-22-morning-51062507014-1.png",
+      "video": "output/2026-12-22-morning-51062507014-1-reel.mp4",
+      "audio": "Audio/ReelAudio-36387.mp3",
+      "audio_index": 2,
+      "generated_at": "2026-12-22T12:54:06+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18114183926189641",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

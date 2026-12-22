@@ -10602,6 +10602,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-23",
+      "quote": {
+        "text": "A person can be grateful for the life they built and still admit the foundation was chosen from fear. Gratitude does not require calling the fear wisdom.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#thoughtfulwords",
+        "#quotesdaily",
+        "#motivation",
+        "#mindfulwriting",
+        "#lifeinwords",
+        "#mindfulness",
+        "#dailyreflection",
+        "#deepquotes",
+        "#success",
+        "#innerstillness",
+        "#selfgrowthjourney",
+        "#love",
+        "#softstrength",
+        "#intentionalliving",
+        "#life",
+        "#glimpseofthoughts",
+        "#mindsetshift",
+        "#wisdom",
+        "#quietwisdom",
+        "#disciplineequalsfreedom"
+      ],
+      "image": "output/2026-12-23-night-51171964664-1.png",
+      "video": "output/2026-12-23-night-51171964664-1-reel.mp4",
+      "audio": "Audio/ReelAudio-86980.mp3",
+      "audio_index": 4,
+      "generated_at": "2026-12-22T21:16:35+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18117627493885217",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

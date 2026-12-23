@@ -10649,6 +10649,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-23",
+      "quote": {
+        "text": "The first sign of peace may be how little you want to explain your decisions to people who benefit from doubting them.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#dailyreflection",
+        "#reflectivewriting",
+        "#wisdom",
+        "#innerstillness",
+        "#modernwisdom",
+        "#positivity",
+        "#softstrength",
+        "#quotesdaily",
+        "#growth",
+        "#glimpseofthoughts",
+        "#lifeinwords",
+        "#quotes",
+        "#quietwisdom",
+        "#deepquotes",
+        "#inspiration",
+        "#editorialquotes",
+        "#selfgrowthjourney",
+        "#motivation",
+        "#thoughtfulwords",
+        "#intentionalliving"
+      ],
+      "image": "output/2026-12-23-morning-51333454726-1.png",
+      "video": "output/2026-12-23-morning-51333454726-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-23T12:35:15+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18144002341628369",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

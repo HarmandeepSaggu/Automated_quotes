@@ -10743,6 +10743,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-24",
+      "quote": {
+        "text": "The past keeps offering lessons in the voice of punishment. You do not have to listen just because the subject is something you regret.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#glimpseofthoughts",
+        "#disciplineequalsfreedom",
+        "#positivity",
+        "#quietwisdom",
+        "#meaningfullife",
+        "#growth",
+        "#editorialquotes",
+        "#reflectivewriting",
+        "#quotes",
+        "#thoughtfulwords",
+        "#modernwisdom",
+        "#inspiration",
+        "#mindfulwriting",
+        "#quotesdaily",
+        "#motivation",
+        "#dailyreflection",
+        "#lifeinwords",
+        "#mindfulness",
+        "#innerstillness",
+        "#deepquotes"
+      ],
+      "image": "output/2026-12-24-night-51438399098-1.png",
+      "video": "output/2026-12-24-night-51438399098-1-reel.mp4",
+      "audio": "Audio/ReelAudio-36387.mp3",
+      "audio_index": 2,
+      "generated_at": "2026-12-23T21:08:12+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "17895048318688567",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

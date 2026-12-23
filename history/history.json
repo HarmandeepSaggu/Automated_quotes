@@ -10696,6 +10696,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-23",
+      "quote": {
+        "text": "You can fail publicly and still be less embarrassed than you were living privately with a life that looked right but felt wrong.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#mindfulwriting",
+        "#quotesdaily",
+        "#growth",
+        "#dailyreflection",
+        "#lifeinwords",
+        "#quotes",
+        "#innerstillness",
+        "#deepquotes",
+        "#inspiration",
+        "#softstrength",
+        "#selfgrowthjourney",
+        "#motivation",
+        "#glimpseofthoughts",
+        "#intentionalliving",
+        "#mindfulness",
+        "#quietwisdom",
+        "#mindsetshift",
+        "#success",
+        "#editorialquotes",
+        "#disciplineequalsfreedom"
+      ],
+      "image": "output/2026-12-23-evening-51396922252-1.png",
+      "video": "output/2026-12-23-evening-51396922252-1-reel.mp4",
+      "audio": "Audio/ReelAudio-20992.mp3",
+      "audio_index": 1,
+      "generated_at": "2026-12-23T17:40:22+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18123769238047259",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

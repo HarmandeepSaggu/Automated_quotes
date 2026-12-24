@@ -10884,6 +10884,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-25",
+      "quote": {
+        "text": "You do not have to turn an unfinished life into a crisis. Some answers need years of living before they become clear enough to be useful.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#quietwisdom",
+        "#deepquotes",
+        "#love",
+        "#editorialquotes",
+        "#selfgrowthjourney",
+        "#life",
+        "#thoughtfulwords",
+        "#intentionalliving",
+        "#wisdom",
+        "#mindfulwriting",
+        "#mindsetshift",
+        "#positivity",
+        "#dailyreflection",
+        "#disciplineequalsfreedom",
+        "#growth",
+        "#innerstillness",
+        "#meaningfullife",
+        "#quotes",
+        "#softstrength",
+        "#reflectivewriting"
+      ],
+      "image": "output/2026-12-25-night-51667146984-1.png",
+      "video": "output/2026-12-25-night-51667146984-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-24T21:07:37+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18667552720018654",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

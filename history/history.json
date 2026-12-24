@@ -10837,6 +10837,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-24",
+      "quote": {
+        "text": "A person can know better and still repeat the pattern. Information enters the mind quickly; the body takes longer to believe it is safe to choose differently.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#dailyreflection",
+        "#selfgrowthjourney",
+        "#life",
+        "#innerstillness",
+        "#intentionalliving",
+        "#wisdom",
+        "#softstrength",
+        "#mindsetshift",
+        "#positivity",
+        "#glimpseofthoughts",
+        "#disciplineequalsfreedom",
+        "#growth",
+        "#quietwisdom",
+        "#meaningfullife",
+        "#quotes",
+        "#editorialquotes",
+        "#reflectivewriting",
+        "#inspiration",
+        "#thoughtfulwords",
+        "#modernwisdom"
+      ],
+      "image": "output/2026-12-24-evening-51634644717-1.png",
+      "video": "output/2026-12-24-evening-51634644717-1-reel.mp4",
+      "audio": "Audio/ReelAudio-86980.mp3",
+      "audio_index": 4,
+      "generated_at": "2026-12-24T17:29:21+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18134742253893393",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

@@ -10978,6 +10978,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-25",
+      "quote": {
+        "text": "A good decision can feel like grief when it closes a possibility that once gave you hope. The sadness does not invalidate the decision.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#mindfulwriting",
+        "#reflectivewriting",
+        "#mindfulness",
+        "#dailyreflection",
+        "#modernwisdom",
+        "#success",
+        "#innerstillness",
+        "#quotesdaily",
+        "#love",
+        "#softstrength",
+        "#lifeinwords",
+        "#life",
+        "#glimpseofthoughts",
+        "#deepquotes",
+        "#wisdom",
+        "#quietwisdom",
+        "#selfgrowthjourney",
+        "#positivity",
+        "#editorialquotes",
+        "#intentionalliving"
+      ],
+      "image": "output/2026-12-25-evening-51821716234-1.png",
+      "video": "output/2026-12-25-evening-51821716234-1-reel.mp4",
+      "audio": "Audio/ReelAudio-36387.mp3",
+      "audio_index": 2,
+      "generated_at": "2026-12-25T17:26:39+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "17885872296632428",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

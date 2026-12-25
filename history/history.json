@@ -10931,6 +10931,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-25",
+      "quote": {
+        "text": "The desire to be understood can keep you attached to people who have heard you clearly and simply do not want to respond differently.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#glimpseofthoughts",
+        "#mindsetshift",
+        "#growth",
+        "#quietwisdom",
+        "#disciplineequalsfreedom",
+        "#quotes",
+        "#editorialquotes",
+        "#meaningfullife",
+        "#inspiration",
+        "#thoughtfulwords",
+        "#reflectivewriting",
+        "#motivation",
+        "#mindfulwriting",
+        "#modernwisdom",
+        "#mindfulness",
+        "#dailyreflection",
+        "#quotesdaily",
+        "#success",
+        "#innerstillness",
+        "#lifeinwords"
+      ],
+      "image": "output/2026-12-25-morning-51785220546-1.png",
+      "video": "output/2026-12-25-morning-51785220546-1-reel.mp4",
+      "audio": "Audio/ReelAudio-20992.mp3",
+      "audio_index": 1,
+      "generated_at": "2026-12-25T12:29:49+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18103701329650022",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

@@ -11072,6 +11072,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-26",
+      "quote": {
+        "text": "There is no version of the past where you become completely safe from disappointment. At some point, living requires choosing what is worth risking.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#quietwisdom",
+        "#meaningfullife",
+        "#positivity",
+        "#editorialquotes",
+        "#reflectivewriting",
+        "#growth",
+        "#thoughtfulwords",
+        "#modernwisdom",
+        "#quotes",
+        "#mindfulwriting",
+        "#quotesdaily",
+        "#inspiration",
+        "#dailyreflection",
+        "#lifeinwords",
+        "#motivation",
+        "#innerstillness",
+        "#deepquotes",
+        "#mindfulness",
+        "#softstrength",
+        "#selfgrowthjourney"
+      ],
+      "image": "output/2026-12-26-morning-51943560630-1.png",
+      "video": "output/2026-12-26-morning-51943560630-1-reel.mp4",
+      "audio": "Audio/ReelAudio-86980.mp3",
+      "audio_index": 4,
+      "generated_at": "2026-12-26T11:50:44+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18003502860023648",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

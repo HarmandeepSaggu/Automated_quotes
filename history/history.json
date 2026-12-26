@@ -11119,6 +11119,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-26",
+      "quote": {
+        "text": "You may be waiting for your old life to make sense before allowing a new one to begin. Some meanings only appear when you stop returning to ask.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#quietwisdom",
+        "#selfgrowthjourney",
+        "#life",
+        "#editorialquotes",
+        "#intentionalliving",
+        "#wisdom",
+        "#thoughtfulwords",
+        "#mindsetshift",
+        "#positivity",
+        "#mindfulwriting",
+        "#disciplineequalsfreedom",
+        "#growth",
+        "#dailyreflection",
+        "#meaningfullife",
+        "#quotes",
+        "#innerstillness",
+        "#reflectivewriting",
+        "#inspiration",
+        "#softstrength",
+        "#modernwisdom"
+      ],
+      "image": "output/2026-12-26-evening-51977097953-1.png",
+      "video": "output/2026-12-26-evening-51977097953-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-26T16:42:50+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18109241213418495",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

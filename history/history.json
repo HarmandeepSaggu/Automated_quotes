@@ -11166,6 +11166,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-27",
+      "quote": {
+        "text": "The cost of changing your mind is often disappointing the people who preferred your certainty to your truth. Their surprise does not make your honesty premature.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#quietwisdom",
+        "#reflectivewriting",
+        "#mindfulness",
+        "#editorialquotes",
+        "#modernwisdom",
+        "#success",
+        "#thoughtfulwords",
+        "#quotesdaily",
+        "#love",
+        "#mindfulwriting",
+        "#lifeinwords",
+        "#life",
+        "#dailyreflection",
+        "#deepquotes",
+        "#wisdom",
+        "#innerstillness",
+        "#selfgrowthjourney",
+        "#positivity",
+        "#softstrength",
+        "#intentionalliving"
+      ],
+      "image": "output/2026-12-27-night-52000604882-1.png",
+      "video": "output/2026-12-27-night-52000604882-1-reel.mp4",
+      "audio": "Audio/ReelAudio-20992.mp3",
+      "audio_index": 1,
+      "generated_at": "2026-12-26T19:58:19+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "17952664494364484",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

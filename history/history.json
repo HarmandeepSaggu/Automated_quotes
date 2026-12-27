@@ -11213,6 +11213,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-27",
+      "quote": {
+        "text": "You cannot keep every possibility open without standing in the doorway of your own life. Choice is partly the grief of letting other versions end.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#glimpseofthoughts",
+        "#modernwisdom",
+        "#life",
+        "#quietwisdom",
+        "#quotesdaily",
+        "#wisdom",
+        "#editorialquotes",
+        "#lifeinwords",
+        "#positivity",
+        "#thoughtfulwords",
+        "#deepquotes",
+        "#growth",
+        "#mindfulwriting",
+        "#selfgrowthjourney",
+        "#quotes",
+        "#dailyreflection",
+        "#intentionalliving",
+        "#inspiration",
+        "#innerstillness",
+        "#mindsetshift"
+      ],
+      "image": "output/2026-12-27-morning-52104939917-1.png",
+      "video": "output/2026-12-27-morning-52104939917-1-reel.mp4",
+      "audio": "Audio/ReelAudio-36387.mp3",
+      "audio_index": 2,
+      "generated_at": "2026-12-27T11:57:56+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18101133410154722",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

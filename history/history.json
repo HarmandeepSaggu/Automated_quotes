@@ -11307,6 +11307,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-28",
+      "quote": {
+        "text": "You do not have to be healed before making a wise decision. Sometimes the decision is what stops the wound from being reopened every week.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#dailyreflection",
+        "#lifeinwords",
+        "#inspiration",
+        "#innerstillness",
+        "#deepquotes",
+        "#motivation",
+        "#softstrength",
+        "#selfgrowthjourney",
+        "#mindfulness",
+        "#glimpseofthoughts",
+        "#intentionalliving",
+        "#success",
+        "#quietwisdom",
+        "#mindsetshift",
+        "#love",
+        "#editorialquotes",
+        "#disciplineequalsfreedom",
+        "#life",
+        "#thoughtfulwords",
+        "#meaningfullife"
+      ],
+      "image": "output/2026-12-28-night-52166854425-1.png",
+      "video": "output/2026-12-28-night-52166854425-1-reel.mp4",
+      "audio": "Audio/ReelAudio-86980.mp3",
+      "audio_index": 4,
+      "generated_at": "2026-12-27T20:28:05+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18089167046722547",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

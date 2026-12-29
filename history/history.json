@@ -11495,6 +11495,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-29",
+      "quote": {
+        "text": "You are allowed to stop when continuing would only prove that you can tolerate more pain. Endurance is not automatically wisdom.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#innerstillness",
+        "#mindsetshift",
+        "#growth",
+        "#softstrength",
+        "#disciplineequalsfreedom",
+        "#quotes",
+        "#glimpseofthoughts",
+        "#meaningfullife",
+        "#inspiration",
+        "#quietwisdom",
+        "#reflectivewriting",
+        "#motivation",
+        "#editorialquotes",
+        "#modernwisdom",
+        "#mindfulness",
+        "#thoughtfulwords",
+        "#quotesdaily",
+        "#success",
+        "#mindfulwriting",
+        "#lifeinwords"
+      ],
+      "image": "output/2026-12-29-morning-52534484786-1.png",
+      "video": "output/2026-12-29-morning-52534484786-1-reel.mp4",
+      "audio": "Audio/ReelAudio-5731.mp3",
+      "audio_index": 3,
+      "generated_at": "2026-12-29T13:50:06+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "17949298968368736",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

@@ -11589,6 +11589,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-30",
+      "quote": {
+        "text": "You can be surrounded by people and still spend the whole evening editing yourself into someone who is easier to keep around.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#mindfulwriting",
+        "#modernwisdom",
+        "#success",
+        "#dailyreflection",
+        "#quotesdaily",
+        "#love",
+        "#innerstillness",
+        "#lifeinwords",
+        "#life",
+        "#softstrength",
+        "#deepquotes",
+        "#wisdom",
+        "#glimpseofthoughts",
+        "#selfgrowthjourney",
+        "#positivity",
+        "#quietwisdom",
+        "#intentionalliving",
+        "#growth",
+        "#editorialquotes",
+        "#mindsetshift"
+      ],
+      "image": "output/2026-12-30-night-52623374712-1.png",
+      "video": "output/2026-12-30-night-52623374712-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-29T22:03:36+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "17897267790619582",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

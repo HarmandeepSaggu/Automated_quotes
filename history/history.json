@@ -11542,6 +11542,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-29",
+      "quote": {
+        "text": "A mistake is not a biography. It is one piece of information about a person who was learning, choosing, fearing, and trying to be loved.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#innerstillness",
+        "#lifeinwords",
+        "#quotes",
+        "#softstrength",
+        "#deepquotes",
+        "#inspiration",
+        "#glimpseofthoughts",
+        "#selfgrowthjourney",
+        "#motivation",
+        "#quietwisdom",
+        "#intentionalliving",
+        "#mindfulness",
+        "#editorialquotes",
+        "#mindsetshift",
+        "#success",
+        "#thoughtfulwords",
+        "#disciplineequalsfreedom",
+        "#love",
+        "#mindfulwriting",
+        "#meaningfullife"
+      ],
+      "image": "output/2026-12-29-evening-52585283175-1.png",
+      "video": "output/2026-12-29-evening-52585283175-1-reel.mp4",
+      "audio": "Audio/ReelAudio-86980.mp3",
+      "audio_index": 4,
+      "generated_at": "2026-12-29T18:25:17+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18091795574328027",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

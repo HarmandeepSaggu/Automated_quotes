@@ -11730,6 +11730,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-31",
+      "quote": {
+        "text": "You learn a lot about a friendship from what happens after you stop initiating. The silence answers a question that politeness kept postponing.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#mindfulwriting",
+        "#intentionalliving",
+        "#quotes",
+        "#dailyreflection",
+        "#mindsetshift",
+        "#inspiration",
+        "#innerstillness",
+        "#disciplineequalsfreedom",
+        "#motivation",
+        "#softstrength",
+        "#meaningfullife",
+        "#mindfulness",
+        "#glimpseofthoughts",
+        "#reflectivewriting",
+        "#success",
+        "#quietwisdom",
+        "#modernwisdom",
+        "#love",
+        "#editorialquotes",
+        "#quotesdaily"
+      ],
+      "image": "output/2026-12-31-night-52847576900-1.png",
+      "video": "output/2026-12-31-night-52847576900-1-reel.mp4",
+      "audio": "Audio/ReelAudio-5731.mp3",
+      "audio_index": 3,
+      "generated_at": "2026-12-30T21:53:41+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18142125292641964",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

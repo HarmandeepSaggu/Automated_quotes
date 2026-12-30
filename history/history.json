@@ -11683,6 +11683,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-30",
+      "quote": {
+        "text": "Loneliness is not only having no one to call. Sometimes it is having people to call and not knowing which version of yourself will be welcome on the other end.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#quietwisdom",
+        "#lifeinwords",
+        "#growth",
+        "#editorialquotes",
+        "#deepquotes",
+        "#quotes",
+        "#thoughtfulwords",
+        "#selfgrowthjourney",
+        "#inspiration",
+        "#mindfulwriting",
+        "#intentionalliving",
+        "#motivation",
+        "#dailyreflection",
+        "#mindsetshift",
+        "#mindfulness",
+        "#innerstillness",
+        "#disciplineequalsfreedom",
+        "#success",
+        "#softstrength",
+        "#meaningfullife"
+      ],
+      "image": "output/2026-12-30-evening-52810024636-1.png",
+      "video": "output/2026-12-30-evening-52810024636-1-reel.mp4",
+      "audio": "Audio/ReelAudio-36387.mp3",
+      "audio_index": 2,
+      "generated_at": "2026-12-30T18:10:48+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "17913542829332071",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

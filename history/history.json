@@ -11636,6 +11636,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-30",
+      "quote": {
+        "text": "The person who always says they are fine may not be hiding pain. They may be tired of watching concern turn into advice before it becomes presence.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#innerstillness",
+        "#modernwisdom",
+        "#quotes",
+        "#softstrength",
+        "#quotesdaily",
+        "#inspiration",
+        "#glimpseofthoughts",
+        "#lifeinwords",
+        "#motivation",
+        "#quietwisdom",
+        "#deepquotes",
+        "#mindfulness",
+        "#editorialquotes",
+        "#selfgrowthjourney",
+        "#success",
+        "#thoughtfulwords",
+        "#intentionalliving",
+        "#love",
+        "#mindfulwriting",
+        "#mindsetshift"
+      ],
+      "image": "output/2026-12-30-morning-52755298211-1.png",
+      "video": "output/2026-12-30-morning-52755298211-1-reel.mp4",
+      "audio": "Audio/ReelAudio-20992.mp3",
+      "audio_index": 1,
+      "generated_at": "2026-12-30T13:01:44+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18091051013320403",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

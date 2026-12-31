@@ -11777,6 +11777,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-31",
+      "quote": {
+        "text": "Being understood is not the same as being correctly described. Someone can know your story and still miss what it did to you.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#editorialquotes",
+        "#selfgrowthjourney",
+        "#positivity",
+        "#thoughtfulwords",
+        "#intentionalliving",
+        "#growth",
+        "#mindfulwriting",
+        "#mindsetshift",
+        "#quotes",
+        "#dailyreflection",
+        "#disciplineequalsfreedom",
+        "#inspiration",
+        "#innerstillness",
+        "#meaningfullife",
+        "#motivation",
+        "#softstrength",
+        "#reflectivewriting",
+        "#mindfulness",
+        "#glimpseofthoughts",
+        "#modernwisdom"
+      ],
+      "image": "output/2026-12-31-morning-52972225559-1.png",
+      "video": "output/2026-12-31-morning-52972225559-1-reel.mp4",
+      "audio": "Audio/ReelAudio-86980.mp3",
+      "audio_index": 4,
+      "generated_at": "2026-12-31T13:22:19+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18032480255704864",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

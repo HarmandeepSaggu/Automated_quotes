@@ -11918,6 +11918,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2027-01-01",
+      "quote": {
+        "text": "You can want company and still not have the energy to perform a version of yourself that makes company feel easy.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#mindfulwriting",
+        "#meaningfullife",
+        "#quotes",
+        "#dailyreflection",
+        "#reflectivewriting",
+        "#inspiration",
+        "#innerstillness",
+        "#modernwisdom",
+        "#motivation",
+        "#softstrength",
+        "#quotesdaily",
+        "#mindfulness",
+        "#glimpseofthoughts",
+        "#lifeinwords",
+        "#success",
+        "#quietwisdom",
+        "#deepquotes",
+        "#love",
+        "#editorialquotes",
+        "#selfgrowthjourney"
+      ],
+      "image": "output/2027-01-01-night-53043204040-1.png",
+      "video": "output/2027-01-01-night-53043204040-1-reel.mp4",
+      "audio": "Audio/ReelAudio-36387.mp3",
+      "audio_index": 2,
+      "generated_at": "2026-12-31T21:44:56+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "17998654032110962",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

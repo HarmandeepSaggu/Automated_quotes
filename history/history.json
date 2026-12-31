@@ -11871,6 +11871,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2027-01-01",
+      "quote": {
+        "text": "Some people keep secrets not because they are mysterious, but because the last truth they shared became entertainment for someone else.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#softstrength",
+        "#lifeinwords",
+        "#motivation",
+        "#glimpseofthoughts",
+        "#deepquotes",
+        "#mindfulness",
+        "#quietwisdom",
+        "#selfgrowthjourney",
+        "#success",
+        "#editorialquotes",
+        "#intentionalliving",
+        "#love",
+        "#thoughtfulwords",
+        "#mindsetshift",
+        "#life",
+        "#mindfulwriting",
+        "#disciplineequalsfreedom",
+        "#wisdom",
+        "#dailyreflection",
+        "#meaningfullife"
+      ],
+      "image": "output/2027-01-01-night-53040008646-1.png",
+      "video": "output/2027-01-01-night-53040008646-1-reel.mp4",
+      "audio": "Audio/ReelAudio-20992.mp3",
+      "audio_index": 1,
+      "generated_at": "2026-12-31T21:19:36+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18022094396977411",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

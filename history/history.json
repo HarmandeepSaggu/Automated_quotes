@@ -11824,6 +11824,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2026-12-31",
+      "quote": {
+        "text": "A crowded room can feel empty when you are waiting for one person who has already shown you that they will not look up.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#innerstillness",
+        "#reflectivewriting",
+        "#mindfulness",
+        "#softstrength",
+        "#modernwisdom",
+        "#success",
+        "#glimpseofthoughts",
+        "#quotesdaily",
+        "#love",
+        "#quietwisdom",
+        "#lifeinwords",
+        "#life",
+        "#editorialquotes",
+        "#deepquotes",
+        "#wisdom",
+        "#thoughtfulwords",
+        "#selfgrowthjourney",
+        "#positivity",
+        "#mindfulwriting",
+        "#intentionalliving"
+      ],
+      "image": "output/2026-12-31-evening-53015732021-1.png",
+      "video": "output/2026-12-31-evening-53015732021-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2026-12-31T18:19:13+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18128094254290516",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

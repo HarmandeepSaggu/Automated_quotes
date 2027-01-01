@@ -12059,6 +12059,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2027-01-02",
+      "quote": {
+        "text": "You become close to someone when you no longer need every pause between you to be filled with evidence that the connection is safe.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#innerstillness",
+        "#deepquotes",
+        "#wisdom",
+        "#softstrength",
+        "#selfgrowthjourney",
+        "#positivity",
+        "#glimpseofthoughts",
+        "#intentionalliving",
+        "#growth",
+        "#quietwisdom",
+        "#mindsetshift",
+        "#quotes",
+        "#editorialquotes",
+        "#disciplineequalsfreedom",
+        "#inspiration",
+        "#thoughtfulwords",
+        "#meaningfullife",
+        "#motivation",
+        "#mindfulwriting",
+        "#reflectivewriting"
+      ],
+      "image": "output/2027-01-02-night-53206011977-1.png",
+      "video": "output/2027-01-02-night-53206011977-1-reel.mp4",
+      "audio": "Audio/ReelAudio-19425.mp3",
+      "audio_index": 0,
+      "generated_at": "2027-01-01T22:00:16+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18114060515230118",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

@@ -11965,6 +11965,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2027-01-01",
+      "quote": {
+        "text": "It is hard to tell whether you miss them or miss having somewhere to place all the tenderness that has nowhere to go tonight.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#dailyreflection",
+        "#reflectivewriting",
+        "#love",
+        "#innerstillness",
+        "#modernwisdom",
+        "#life",
+        "#softstrength",
+        "#quotesdaily",
+        "#wisdom",
+        "#glimpseofthoughts",
+        "#lifeinwords",
+        "#positivity",
+        "#quietwisdom",
+        "#deepquotes",
+        "#growth",
+        "#editorialquotes",
+        "#selfgrowthjourney",
+        "#quotes",
+        "#thoughtfulwords",
+        "#intentionalliving"
+      ],
+      "image": "output/2027-01-01-morning-53147780243-1.png",
+      "video": "output/2027-01-01-morning-53147780243-1-reel.mp4",
+      "audio": "Audio/ReelAudio-5731.mp3",
+      "audio_index": 3,
+      "generated_at": "2027-01-01T13:52:44+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18151137220718913",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }

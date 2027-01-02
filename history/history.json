@@ -12106,6 +12106,53 @@
         }
       ],
       "status": "posted"
+    },
+    {
+      "date": "2027-01-02",
+      "quote": {
+        "text": "Some people are celebrated for being strong until strength makes them less available. Then everyone remembers how useful their exhaustion was.",
+        "author": "Unknown",
+        "category": "Life",
+        "source": "local"
+      },
+      "caption": "A quiet reminder to notice the life already unfolding.",
+      "hashtags": [
+        "#dailyreflection",
+        "#meaningfullife",
+        "#wisdom",
+        "#innerstillness",
+        "#reflectivewriting",
+        "#positivity",
+        "#softstrength",
+        "#modernwisdom",
+        "#growth",
+        "#glimpseofthoughts",
+        "#quotesdaily",
+        "#quotes",
+        "#quietwisdom",
+        "#lifeinwords",
+        "#inspiration",
+        "#editorialquotes",
+        "#deepquotes",
+        "#motivation",
+        "#thoughtfulwords",
+        "#selfgrowthjourney"
+      ],
+      "image": "output/2027-01-02-morning-53297776854-1.png",
+      "video": "output/2027-01-02-morning-53297776854-1-reel.mp4",
+      "audio": "Audio/ReelAudio-20992.mp3",
+      "audio_index": 1,
+      "generated_at": "2027-01-02T12:31:58+00:00",
+      "platforms": [
+        {
+          "platform": "instagram",
+          "success": true,
+          "message": "Instagram Reel published",
+          "external_id": "18120193556126398",
+          "details": {}
+        }
+      ],
+      "status": "posted"
     }
   ]
 }
